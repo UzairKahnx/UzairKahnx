@@ -24,6 +24,19 @@ AI / ML Engineer | Building RAG systems, agentic AI, and computer-vision models 
 - ML/Software Intern, Arch Technologies (2026)
 - Software Development Intern, AlphaTech Software House (2025), FastAPI, Django, React
 
+## Education & Certifications
+- BS Computer Science, University of Swat (2022–2026), CGPA 3.7/4.0
+- Microsoft Certified: Azure AI Fundamentals (AI-900)
+- IBM RAG and Agentic AI Specialization (Coursera)
+- Machine Learning Specialization (Coursera)
+- NAVTTC: AI, Machine Learning and Deep Learning
+
+
+## Currently Learning
+- AI Engineering at Atomcamp bootcamp (launched by PESEB), Islamabad
+
+
+
 ## Connect
 [LinkedIn](<https://www.linkedin.com/in/uzair-khan-bb7622351/>) · uzairkhan.pk25@gmail.com
 
