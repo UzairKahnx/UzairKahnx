@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Uzair Khan 👋
+AI / ML Engineer | Building RAG systems, agentic AI, and computer-vision models with Python
+📍 Mingora, Pakistan · BS Computer Science, University of Swat (CGPA 3.7/4.0)
+🏅 Microsoft Certified: Azure AI Fundamentals (AI-900)
 
-<!--
-**UzairKahnx/UzairKahnx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Tech Stack
+**AI/ML:** TensorFlow, Scikit-learn, Pandas, NumPy, RAG, CrewAI, ChromaDB, Sentence-Transformers
+**Backend/Web:** Python, FastAPI, Django, React.js, Next.js, REST APIs
+**Databases/Tools:** PostgreSQL, MySQL, MongoDB, Git, Postman
 
-Here are some ideas to get you started:
+## Featured Projects
+- [**RAG Document Assistant**](<https://github.com/UzairKahnx/hr-sme-rag-assistant>) – answers strictly from uploaded PDF/DOCX/TXT/CSV files, with source citations. ChromaDB + Gradio, [live demo](<https://hr-sme-rag-assistant-bzajyiblyxrga5fmutkdn3.streamlit.app/)>).
+- [**Bone Fracture Detection**](<https://github.com/UzairKahnx/bone-fracture-detection>) – CNN/ResNet50 classifier on X-rays with CLAHE enhancement and augmentation.
+- [**Multi-Agent System (CrewAI)**](<https://github.com/UzairKahnx/Crewai-Web-Research-Assistant>) – hierarchical supervisor and worker agents with tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## Experience
+- ML/Software Intern, Arch Technologies (2026)
+- Software Development Intern, AlphaTech Software House (2025), FastAPI, Django, React
+
+## Connect
+[LinkedIn](<https://www.linkedin.com/in/uzair-khan-bb7622351/>) · uzairkhan.pk25@gmail.com
