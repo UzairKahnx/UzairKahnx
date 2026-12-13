@@ -40,7 +40,4 @@ AI / ML Engineer | Building RAG systems, agentic AI, and computer-vision models 
 ## Connect
 [LinkedIn](<https://www.linkedin.com/in/uzair-khan-bb7622351/>) · uzairkhan.pk25@gmail.com
 
-```mermaid
-flowchart LR
-    A[Upload docs] --> B[Chunk + embed] --> C[(ChromaDB)] --> D[Retrieve] --> E[LLM answer + citations]
-```
+
