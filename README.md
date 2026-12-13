@@ -8,6 +8,12 @@ AI / ML Engineer | Building RAG systems, agentic AI, and computer-vision models 
 **Backend/Web:** Python, FastAPI, Django, React.js, Next.js, REST APIs
 **Databases/Tools:** PostgreSQL, MySQL, MongoDB, Git, Postman
 
+![Skills](https://skillicons.dev/icons?i=python,tensorflow,fastapi,django,react,nextjs,postgres,mongodb,git)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=uzairkahnx&layout=compact)
+
+## Featured Projects
+
 ## Featured Projects
 - [**RAG Document Assistant**](<https://github.com/UzairKahnx/hr-sme-rag-assistant>) – answers strictly from uploaded PDF/DOCX/TXT/CSV files, with source citations. ChromaDB + Gradio, [live demo](<https://hr-sme-rag-assistant-bzajyiblyxrga5fmutkdn3.streamlit.app/)>).
 - [**Bone Fracture Detection**](<https://github.com/UzairKahnx/bone-fracture-detection>) – CNN/ResNet50 classifier on X-rays with CLAHE enhancement and augmentation.
@@ -20,3 +26,8 @@ AI / ML Engineer | Building RAG systems, agentic AI, and computer-vision models 
 
 ## Connect
 [LinkedIn](<https://www.linkedin.com/in/uzair-khan-bb7622351/>) · uzairkhan.pk25@gmail.com
+
+```mermaid
+flowchart LR
+    A[Upload docs] --> B[Chunk + embed] --> C[(ChromaDB)] --> D[Retrieve] --> E[LLM answer + citations]
+```
