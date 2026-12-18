@@ -1,6 +1,6 @@
 # Hi, I'm Uzair Khan 👋
 AI / ML Engineer | Building RAG systems, agentic AI, and computer-vision models with Python
-📍 Mingora, Pakistan · BS Computer Science, University of Swat (CGPA 3.6/4.0)
+BS Computer Science, University of Swat (CGPA 3.6/4.0)
 🏅 Microsoft Certified: Azure AI Fundamentals (AI-900)
 
 ## Tech Stack
